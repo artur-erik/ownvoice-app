@@ -1,0 +1,1 @@
+("wideband acoustic immittance" | absorbance | reflectance | "middle ear impedance" | admittance | immittance | "middle ear muscle reflex" | MEMR) + (vocalization | vocalisation | speaking | humming | phonation | "own voice" | "self-generated" | singing) + ("middle ear" | stapedius | "acoustic reflex")

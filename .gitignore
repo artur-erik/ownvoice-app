@@ -1,0 +1,6 @@
+app/.venv/
+app/listening/
+__pycache__/
+.pytest_cache/
+*.wav
+*.flac

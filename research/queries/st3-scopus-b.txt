@@ -1,0 +1,1 @@
+TITLE-ABS-KEY ( ( stapedius OR "middle ear muscle*" OR "acoustic reflex" OR "tensor tympani" ) AND ( speech OR vocaliz* ) AND ( attenuat* OR "transmission" ) ) AND PUBYEAR > 1999

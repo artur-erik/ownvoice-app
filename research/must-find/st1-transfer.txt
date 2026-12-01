@@ -1,0 +1,4 @@
+# Subtopic 1: measured AC/BC transfer of one's own voice. Chosen 2026-11-26 before any round-2 search. Format: label | DOI or - | title fragment | origin
+Porschmann 2000 | - | bone conduction and air conduction on the sound of one | owner's brief (Scopus EID 2-s2.0-0041110551, no DOI)
+Reinfeldt 2010 | 10.1121/1.3458855 | Hearing one's own voice during phoneme vocalization | owner's brief
+Stenfelt & Reinfeldt 2007 | 10.1080/14992020701545880 | A model of the occlusion effect with bone-conducted stimulation | Reinfeldt 2010 reference list (DOI resolved via Crossref 2026-11-26)

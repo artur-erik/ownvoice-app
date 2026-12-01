@@ -1,0 +1,1 @@
+(abs:"own voice" OR abs:"self-voice" OR abs:"one's own voice" OR abs:"recorded voice") AND (abs:filter OR abs:equalization OR abs:simulation OR abs:perceived OR abs:"bone conduction")

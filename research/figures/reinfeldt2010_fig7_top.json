@@ -1,0 +1,157 @@
+{
+ "source": "Reinfeldt et al. 2010 post-print (reinfeldt2010_submitted.pdf), Fig. 7, post-print p. 25 (PDF page 26), right column top panel: BCreAC_OV_Sens dB (left ordinate) for /e/ (solid), /i/ (dashed), /a/ (dotted), /o/ (dash-dot) per the legend. SEM curves (right ordinate, bottom of panel) not read. Bottom panel (/k/ /t/ /m/ /n/ /s/ /tj/) not read.",
+ "image": "figures/img/reinfeldt2010_fig7_top.png (PDF page 26 at 300 dpi, crop 0.52,0.095,0.87,0.285; the embedded figure is a ~100 dpi raster, 1 source pixel = 3 image pixels)",
+ "x_axis": {
+  "p1": [
+   108,
+   125
+  ],
+  "p2": [
+   769,
+   8000
+  ],
+  "log": true
+ },
+ "y_axis": {
+  "p1": [
+   13,
+   20
+  ],
+  "p2": [
+   585,
+   -30
+  ],
+  "log": false
+ },
+ "calibration_check": "x and y calibrated on label centres/frame (ticks not separable at this resolution): x: '1000' label centre at px 437 maps to 991 Hz (0.9 %); y: '-10' label centre at px 356 maps to -10.0 dB",
+ "curves": {
+  "a_dotted": [
+   [
+    152,
+    274
+   ],
+   [
+    183,
+    300.5
+   ],
+   [
+    218,
+    324.5
+   ],
+   [
+    255,
+    339.5
+   ],
+   [
+    293,
+    376
+   ],
+   [
+    328,
+    374.5
+   ],
+   [
+    403,
+    366.5
+   ],
+   [
+    438,
+    355
+   ],
+   [
+    474,
+    348
+   ],
+   [
+    513,
+    246
+   ],
+   [
+    549,
+    202
+   ]
+  ],
+  "black_upper_unidentified": [
+   [
+    293,
+    293
+   ],
+   [
+    365,
+    219.5
+   ],
+   [
+    403,
+    155.5
+   ],
+   [
+    438,
+    172.5
+   ],
+   [
+    474,
+    149
+   ]
+  ],
+  "black_middle_unidentified": [
+   [
+    293,
+    313
+   ],
+   [
+    365,
+    239.5
+   ],
+   [
+    403,
+    185
+   ],
+   [
+    438,
+    200.5
+   ],
+   [
+    474,
+    196
+   ]
+  ],
+  "black_lower_unidentified": [
+   [
+    293,
+    332
+   ],
+   [
+    365,
+    291.5
+   ],
+   [
+    403,
+    269.5
+   ],
+   [
+    438,
+    263
+   ],
+   [
+    474,
+    225.5
+   ]
+  ],
+  "peak_curve_dashdot_probably_o": [
+   [
+    549,
+    47.5
+   ],
+   [
+    584,
+    138.5
+   ],
+   [
+    621,
+    252
+   ]
+  ]
+ },
+ "picked_by": "Claude, by eye, 2026-11-26 (column scan of dark pixels + identity by eye; LOW RESOLUTION; owner to check or digitise)",
+ "resolution_px": 6
+}

@@ -1,0 +1,1 @@
+("own voice" | "self-voice" | "one's own voice" | "own speech" | "self-generated speech") + ("bone conduction" | "bone-conducted" | "air conduction" | "occlusion effect" | "ear canal") + ("transfer function*" | transmission | measurement* | "sound pressure")

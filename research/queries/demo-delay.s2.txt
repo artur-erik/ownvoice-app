@@ -1,0 +1,1 @@
+("bone conduction" | "bone-conducted" | "body-conducted") + ("own voice" | vocalization | "speech production") + (delay | latency | "phase difference" | "time difference")

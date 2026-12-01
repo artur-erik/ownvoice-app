@@ -1,0 +1,5 @@
+# Subtopic 2: perceptual own-voice simulation and filters. Chosen 2026-11-26 before any round-2 search. Format: label | DOI or - | title fragment | origin
+Vurma 2014 | 10.3109/14015439.2013.775334 | The timbre of the voice as perceived by the singer | owner's brief
+Won 2014 | - | own voice in a two-parameter model | owner's brief; Kimura 2018 ref. [13] (ICMPC paper / thesis purl zg953cx6994, no DOI)
+Kimura & Yotsumoto 2018 | 10.1371/journal.pone.0199443 | Auditory traits of | owner's brief
+Shuster & Durrant 2003 | 10.1016/S0021-9924(02)00132-6 | Toward a better understanding of the perception of self-produced speech | Kimura 2018 ref. [11]

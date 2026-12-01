@@ -1,0 +1,205 @@
+{
+ "source": "Pörschmann 2000, Fig. 6, journal p. 1042 (PDF page 5, upper left): difference in masked thresholds BC minus AC, |L_diff| dB; solid = energetically averaged mean, dash-dot = unvoiced phone, dashed = voiced phone (identity from the in-figure labels 'unvoiced'/'voiced' and the caption)",
+ "image": "figures/img/porschmann2000_fig6.png (PDF page 5 at 300 dpi, crop 0.08,0.085,0.50,0.305)",
+ "x_axis": {
+  "p1": [
+   228.5,
+   500
+  ],
+  "p2": [
+   887,
+   5000
+  ],
+  "log": true
+ },
+ "y_axis": {
+  "p1": [
+   70,
+   10
+  ],
+  "p2": [
+   679,
+   -20
+  ],
+  "log": false
+ },
+ "calibration_check": "x: 1 kHz tick at px 428 maps to 1005 Hz (0.5 %); y: -10 dB tick at px 476 maps to -10.0 dB (0 %)",
+ "curves": {
+  "mean": [
+   [
+    168,
+    447
+   ],
+   [
+    230,
+    375
+   ],
+   [
+    295,
+    293
+   ],
+   [
+    363,
+    215.5
+   ],
+   [
+    427,
+    199.5
+   ],
+   [
+    491,
+    250
+   ],
+   [
+    561,
+    312.5
+   ],
+   [
+    625,
+    310
+   ],
+   [
+    689,
+    346
+   ],
+   [
+    755,
+    364
+   ],
+   [
+    776,
+    332
+   ],
+   [
+    821,
+    479.5
+   ],
+   [
+    887,
+    542.5
+   ],
+   [
+    934,
+    421.5
+   ]
+  ],
+  "unvoiced": [
+   [
+    168,
+    472
+   ],
+   [
+    230,
+    397.5
+   ],
+   [
+    295,
+    317
+   ],
+   [
+    363,
+    244.5
+   ],
+   [
+    433,
+    228.5
+   ],
+   [
+    491,
+    250
+   ],
+   [
+    557,
+    281
+   ],
+   [
+    620,
+    261.5
+   ],
+   [
+    689,
+    288.5
+   ],
+   [
+    760,
+    272.5
+   ],
+   [
+    776,
+    248.5
+   ],
+   [
+    821,
+    412.5
+   ],
+   [
+    887,
+    508
+   ],
+   [
+    934,
+    438
+   ]
+  ],
+  "voiced": [
+   [
+    164,
+    429.5
+   ],
+   [
+    230,
+    354
+   ],
+   [
+    293,
+    273.5
+   ],
+   [
+    363,
+    191.5
+   ],
+   [
+    427,
+    175
+   ],
+   [
+    491,
+    250
+   ],
+   [
+    561,
+    353.5
+   ],
+   [
+    625,
+    379
+   ],
+   [
+    689,
+    432.5
+   ],
+   [
+    757,
+    516
+   ],
+   [
+    776,
+    496.5
+   ],
+   [
+    819,
+    586
+   ],
+   [
+    887,
+    579.5
+   ],
+   [
+    934,
+    406
+   ]
+  ]
+ },
+ "picked_by": "Claude, by eye, 2026-11-26 (curve centre located with a column scan of dark pixels, curve identity by eye; owner to check or replace with WebPlotDigitizer CSV)",
+ "resolution_px": 3
+}

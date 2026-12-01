@@ -1,0 +1,1 @@
+TITLE-ABS-KEY ( ( "own voice" OR "one's own voice" OR "self-voice" OR "own speech" ) AND ( "bone conduct*" ) AND ( negligible OR insignificant OR "minor contribution" OR "small contribution" OR "air conduction dominat*" OR "no significant" ) )

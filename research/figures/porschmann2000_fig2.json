@@ -1,0 +1,141 @@
+{
+ "source": "Pörschmann 2000, Fig. 2, journal p. 1039 (PDF page 2): |H_Air| in dB vs frequency, arithmetic mean over all subjects (solid line); grey dots = standard deviation (not read)",
+ "image": "figures/img/porschmann2000_fig2.png (PDF page 2 at 300 dpi, crop 0.50,0.085,0.93,0.31 of the page)",
+ "x_axis": {
+  "p1": [
+   174,
+   100
+  ],
+  "p2": [
+   927.5,
+   10000
+  ],
+  "log": true
+ },
+ "y_axis": {
+  "p1": [
+   78,
+   0
+  ],
+  "p2": [
+   634,
+   -60
+  ],
+  "log": false
+ },
+ "calibration_check": "x: 1 kHz tick at px 548.5 maps to 986 Hz (1.4 %); y: -30 dB gridline at px 356 maps to -30.0 dB (0 %)",
+ "curves": {
+  "mean": [
+   [
+    176,
+    213.5
+   ],
+   [
+    211,
+    209.5
+   ],
+   [
+    251,
+    207.5
+   ],
+   [
+    287,
+    211
+   ],
+   [
+    324,
+    211.5
+   ],
+   [
+    362,
+    212.5
+   ],
+   [
+    401,
+    213.5
+   ],
+   [
+    437,
+    213.5
+   ],
+   [
+    475,
+    218.5
+   ],
+   [
+    514,
+    231.5
+   ],
+   [
+    535,
+    240.5
+   ],
+   [
+    551,
+    238.5
+   ],
+   [
+    587,
+    220.5
+   ],
+   [
+    628,
+    209.5
+   ],
+   [
+    636,
+    207.5
+   ],
+   [
+    664,
+    223.5
+   ],
+   [
+    701,
+    261.5
+   ],
+   [
+    715,
+    269
+   ],
+   [
+    738,
+    267
+   ],
+   [
+    778,
+    239.5
+   ],
+   [
+    786,
+    240
+   ],
+   [
+    814,
+    264
+   ],
+   [
+    852,
+    332
+   ],
+   [
+    862,
+    360.5
+   ],
+   [
+    888,
+    354.5
+   ],
+   [
+    891,
+    356
+   ],
+   [
+    924,
+    454.5
+   ]
+  ]
+ },
+ "picked_by": "Claude, by eye, 2026-11-26 (curve centre located with a column scan of dark pixels, curve identity by eye; owner to check or replace with WebPlotDigitizer CSV)",
+ "resolution_px": 3
+}

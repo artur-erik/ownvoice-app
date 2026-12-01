@@ -1,0 +1,193 @@
+{
+ "source": "Pörschmann 2000, Fig. 7, journal p. 1042 (PDF page 5, lower left): |H_Bone| (written H_Bonef on the axis) dB; solid = energetically averaged mean, dash-dot = unvoiced, dashed = voiced (in-figure labels + caption)",
+ "image": "figures/img/porschmann2000_fig7.png (PDF page 5 at 300 dpi, crop 0.08,0.395,0.50,0.615)",
+ "x_axis": {
+  "p1": [
+   230,
+   500
+  ],
+  "p2": [
+   884,
+   5000
+  ],
+  "log": true
+ },
+ "y_axis": {
+  "p1": [
+   96,
+   -10
+  ],
+  "p2": [
+   613.5,
+   -40
+  ],
+  "log": false
+ },
+ "calibration_check": "x: 1 kHz tick at px 428.5 maps to 1007 Hz (0.7 %); y: -30 dB tick at px 440 maps to -29.9 dB (0.3 %)",
+ "curves": {
+  "mean": [
+   [
+    170,
+    329
+   ],
+   [
+    230,
+    269
+   ],
+   [
+    298,
+    203.5
+   ],
+   [
+    363,
+    157.5
+   ],
+   [
+    427,
+    159.5
+   ],
+   [
+    490,
+    191
+   ],
+   [
+    560,
+    238
+   ],
+   [
+    624,
+    249
+   ],
+   [
+    687,
+    340
+   ],
+   [
+    753,
+    354.5
+   ],
+   [
+    787,
+    308
+   ],
+   [
+    821,
+    417.5
+   ],
+   [
+    884,
+    531
+   ]
+  ],
+  "unvoiced": [
+   [
+    172,
+    347.5
+   ],
+   [
+    230,
+    288.5
+   ],
+   [
+    298,
+    223.5
+   ],
+   [
+    363,
+    181
+   ],
+   [
+    429,
+    184.5
+   ],
+   [
+    490,
+    191
+   ],
+   [
+    561,
+    210
+   ],
+   [
+    620,
+    204
+   ],
+   [
+    691,
+    295.5
+   ],
+   [
+    753,
+    287
+   ],
+   [
+    789,
+    239.5
+   ],
+   [
+    821,
+    360
+   ],
+   [
+    884,
+    498.5
+   ]
+  ],
+  "voiced": [
+   [
+    170,
+    310
+   ],
+   [
+    230,
+    251.5
+   ],
+   [
+    298,
+    185.5
+   ],
+   [
+    363,
+    137
+   ],
+   [
+    427,
+    137.5
+   ],
+   [
+    490,
+    191
+   ],
+   [
+    564,
+    271
+   ],
+   [
+    622,
+    304
+   ],
+   [
+    685,
+    409
+   ],
+   [
+    757,
+    480
+   ],
+   [
+    787,
+    446
+   ],
+   [
+    821,
+    511
+   ],
+   [
+    884,
+    568.5
+   ]
+  ]
+ },
+ "picked_by": "Claude, by eye, 2026-11-26 (curve centre located with a column scan of dark pixels, curve identity by eye; owner to check or replace with WebPlotDigitizer CSV)",
+ "resolution_px": 3
+}

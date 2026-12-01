@@ -1,0 +1,46 @@
+{
+ "bc_f0_hz": 1054.5891,
+ "bc_q": 0.75,
+ "g_fit": 1.3,
+ "bc_sections": 1.0,
+ "shelf_fc_hz": 2000.0,
+ "fit_rms_db": 0.806,
+ "fit_max_abs_db": 2.369,
+ "fit_points_hz": [
+  404.4,
+  497.4,
+  629.1,
+  801.4,
+  999.6,
+  1251.0,
+  1599.0,
+  2002.0,
+  2497.0,
+  3147.0,
+  3995.0,
+  5000.0,
+  5896.0
+ ],
+ "target_db": [
+  2.78,
+  3.88,
+  5.48,
+  7.33,
+  7.8,
+  6.66,
+  4.92,
+  4.76,
+  3.66,
+  2.84,
+  1.85,
+  1.63,
+  3.24
+ ],
+ "provenance": {
+  "target": "Pörschmann 2000 (Acustica 86, Scopus EID 2-s2.0-0041110551), Fig. 10, sum minus AC",
+  "data_file": "research/figures/porschmann2000_fig10.csv",
+  "status": "figure reading by Claude; AI-checked by a second independent reading where noted in research/figures/check2/",
+  "decisions": "in-phase summation (report, Summation rule); BC band-pass (report, BC filter type); stapedius stage omitted (Q6 not found)",
+  "fitted_by": "ownvoice/fit.py grid search"
+ }
+}

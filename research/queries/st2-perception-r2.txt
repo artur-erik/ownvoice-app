@@ -1,0 +1,1 @@
+TITLE-ABS-KEY ( ( "own voice" OR "one's own voice" OR "self-voice" OR "own-voice" ) AND ( "reverse correlation" OR "voice transformation" OR "recorded voice" OR "recording of" OR "voice recording" ) AND ( perceiv* OR perception OR "sounds like" OR recogni* OR natural* ) ) AND PUBYEAR > 2017

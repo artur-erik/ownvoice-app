@@ -1,0 +1,1 @@
+(stapedius | "middle ear muscle" | "middle ear muscles" | "middle-ear muscle" | "acoustic reflex" | "tensor tympani") + (speaking | "speech production" | "self-generated" | "self-produced" | singing)

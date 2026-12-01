@@ -1,0 +1,1 @@
+TITLE-ABS-KEY ( "occlusion effect" AND ( vocaliz* OR vocalis* OR humming OR phonat* OR "own voice" OR "self-generated" OR "speaking" ) ) AND PUBYEAR > 1999 AND DOCTYPE ( ar OR cp OR re )

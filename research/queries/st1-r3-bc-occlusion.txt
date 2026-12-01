@@ -1,0 +1,1 @@
+TITLE-ABS-KEY ( "occlusion effect" AND ( "bone conduct*" OR "bone-conduct*" ) AND ( model* OR measur* OR "transfer function*" ) ) AND PUBYEAR > 1999 AND DOCTYPE ( ar OR cp OR re )

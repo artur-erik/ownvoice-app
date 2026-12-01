@@ -1,0 +1,13 @@
+curve,x,y,x_px,y_px,dx_pick,dy_pick,source,picked_by
+mean,400.5,-23.61,219,311.5,2.83,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,500,-20.01,282,249.5,3.53,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,630.8,-16.33,348,186,4.46,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,798.7,-13.66,415,140,5.64,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,1001,-13.77,479,142,7.07,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,1249,-15.75,542,176,8.83,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,1598,-18.24,612,219,11.3,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,2002,-19.06,676,233,14.2,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,2500,-24.40,739,325,17.7,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,3154,-24.86,805,333,22.3,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,3993,-25.56,872,345,28.2,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"
+mean,5002,-35.54,936,517,35.4,0.12,"Porschmann 2000, Fig. 7, p. 1042 (PDF p. 5)","Claude (second, independent reader), 2026-12-01"

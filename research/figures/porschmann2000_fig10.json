@@ -1,0 +1,194 @@
+{
+ "source": "Pörschmann 2000, Fig. 10, journal p. 1044 (PDF page 7, upper left): |H| dB; solid = energetic sum BC + AC ('bone conduction & air conduction'), dashed = air conduction, dash-dot = bone conduction (in-figure labels + caption; text p. 1044 says BC dominates 700-1200 Hz, which matches dash-dot above dashed there)",
+ "image": "figures/img/porschmann2000_fig10.png (PDF page 7 at 300 dpi, crop 0.08,0.075,0.50,0.30)",
+ "x_axis": {
+  "p1": [
+   233.5,
+   500
+  ],
+  "p2": [
+   890,
+   5000
+  ],
+  "log": true
+ },
+ "y_axis": {
+  "p1": [
+   185,
+   -10
+  ],
+  "p2": [
+   639,
+   -40
+  ],
+  "log": false
+ },
+ "calibration_check": "x: 1 kHz tick at px 432.5 maps to 1005 Hz (0.5 %); y: -30 dB tick at px 488 maps to -30.0 dB (0 %)",
+ "supersedes": "earlier quick reading of 2026-11-25 (other crop, sum curve only)",
+ "curves": {
+  "sum_BC_AC": [
+   [
+    173,
+    216.5
+   ],
+   [
+    232,
+    198.5
+   ],
+   [
+    299,
+    179.5
+   ],
+   [
+    368,
+    169.5
+   ],
+   [
+    431,
+    177
+   ],
+   [
+    495,
+    189
+   ],
+   [
+    565,
+    204.5
+   ],
+   [
+    629,
+    221
+   ],
+   [
+    692,
+    288
+   ],
+   [
+    758,
+    300.5
+   ],
+   [
+    826,
+    282
+   ],
+   [
+    890,
+    340
+   ],
+   [
+    937,
+    489.5
+   ]
+  ],
+  "AC": [
+   [
+    173,
+    258.5
+   ],
+   [
+    236,
+    257
+   ],
+   [
+    299,
+    262.5
+   ],
+   [
+    366,
+    280
+   ],
+   [
+    435,
+    296
+   ],
+   [
+    497,
+    289.5
+   ],
+   [
+    565,
+    279
+   ],
+   [
+    625,
+    289.5
+   ],
+   [
+    687,
+    343.5
+   ],
+   [
+    758,
+    343.5
+   ],
+   [
+    826,
+    310
+   ],
+   [
+    891,
+    365.5
+   ],
+   [
+    937,
+    538.5
+   ]
+  ],
+  "BC": [
+   [
+    171,
+    393
+   ],
+   [
+    234,
+    335.5
+   ],
+   [
+    297,
+    282.5
+   ],
+   [
+    366,
+    239.5
+   ],
+   [
+    431,
+    241.5
+   ],
+   [
+    495,
+    271.5
+   ],
+   [
+    559,
+    310.5
+   ],
+   [
+    627,
+    319
+   ],
+   [
+    694,
+    404
+   ],
+   [
+    758,
+    414
+   ],
+   [
+    826,
+    464.5
+   ],
+   [
+    890,
+    568
+   ],
+   [
+    937,
+    645.5
+   ]
+  ]
+ },
+ "picked_by": "Claude, by eye, 2026-11-26 (curve centre located with a column scan of dark pixels, curve identity by eye; owner to check or replace with WebPlotDigitizer CSV)",
+ "resolution_px": 3
+}

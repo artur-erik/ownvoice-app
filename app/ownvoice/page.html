@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>OwnVoice</title>
+<style>:root{color-scheme:light}body{font:16px system-ui,sans-serif;max-width:720px;margin:2em auto;padding:0 1em;
+color:#222;background:#fff}h1{margin-bottom:.2em}h2{font-size:1.1em;margin:1.6em 0 .5em}.step{color:#888;margin-right:.4em}
+label{display:block;margin:.8em 0 .2em}input[type=range]{width:100%}.row{display:flex;gap:.8em;align-items:center;flex-wrap:wrap;margin:.6em 0}
+button{font:inherit;padding:.45em 1.1em;cursor:pointer;border-radius:8px;border:1px solid #bbb;background:#f6f6f6}
+button.main{background:#2563eb;color:#fff;border-color:#2563eb}button.rec{background:#dc2626;color:#fff;border-color:#dc2626}
+button:disabled{opacity:.45;cursor:default}small{color:#666}#drop{border:2px dashed #bbb;border-radius:10px;padding:1em;text-align:center;color:#666}
+#drop.over{border-color:#2563eb;color:#2563eb}#msg{min-height:1.4em;font-weight:600}details{margin-top:2em;border-top:1px solid #ddd;padding-top:.6em}
+summary{cursor:pointer;font-weight:600}#quit{float:right;font-size:.85em}</style>
+<button id="quit" title="Stop the app">Quit</button>
+<h1>OwnVoice</h1>
+<p>Hear your voice the way you hear it yourself while talking. <small>Everything stays on this computer.</small></p>
+
+<h2><span class="step">1</span>Your voice</h2>
+<div class="row"><button id="rec" class="rec">● Record</button><span id="rtime"></span>
+<small>Talk normally for 10–30 seconds, close to the microphone.</small></div>
+<div id="drop">…or drop an audio file here, or <label style="display:inline;color:#2563eb;cursor:pointer">choose a file<input type="file" id="f" accept="audio/*" hidden></label></div>
+<div id="voice"></div>
+
+<h2><span class="step">2</span>Listen and compare</h2>
+<div class="row"><audio id="player" controls style="width:100%"></audio></div>
+<div class="row"><button id="ab" class="main" disabled>Switch: now playing <b id="abl">original</b></button>
+<small>Switches at the same moment. Headphones help; say a sentence out loud first, then listen.</small></div>
+<label>Effect <b id="kv">100</b> % <small>(100 % = average from research; move until it sounds like you)</small></label>
+<input type="range" id="k" min="0" max="200" step="10" value="100">
+
+<h2><span class="step">3</span>Keep it</h2>
+<div class="row"><button id="save" disabled>Save as file</button><span id="msg"></span></div>
+
+<details id="adv"><summary>Advanced settings</summary>
+<p><small>Opening this starts from the current preset. While it is open, these sliders are used instead of Effect.</small></p>
+<label>Own-voice strength <b id="bv">100</b> % <small>(bone-conduction band around 1 kHz)</small></label>
+<input type="range" id="bc" min="0" max="200" step="10" value="100">
+<label>Warmth <b id="wv">0</b> dB <small>(below about 600 Hz)</small></label>
+<input type="range" id="wa" min="-10" max="10" step="1" value="0">
+<label>Brightness <b id="tv">0</b> dB <small>(above about 2 kHz)</small></label>
+<input type="range" id="br" min="-9" max="6" step="1" value="0">
+<label>Pitch <b id="pv">0</b> semitones</label>
+<input type="range" id="pi" min="-2" max="2" step="0.1" value="0">
+<label>Formants (vocal-tract length) <b id="vv">1.00</b> <small>(&gt; 1 = smaller-sounding head)</small></label>
+<input type="range" id="vt" min="0.9" max="1.1" step="0.01" value="1">
+<label>Pitch/formant method</label>
+<select id="me"><option value="psola" selected>natural (PSOLA)</option><option value="world">vocoder (WORLD)</option></select>
+</details>
+<script>
+const $=id=>document.getElementById(id);let preset=null,cur='original',timer=null,rec=null,chunks=[],t0=0,tick=null;
+const show=()=>{$('kv').textContent=$('k').value;$('bv').textContent=$('bc').value;$('wv').textContent=$('wa').value;
+ $('tv').textContent=$('br').value;$('pv').textContent=(+$('pi').value).toFixed(1);$('vv').textContent=(+$('vt').value).toFixed(2);};
+const say=t=>{$('msg').textContent=t;};
+function setSrc(which,keep){const p=$('player'),t=p.currentTime,playing=!p.paused;
+ p.src=(which==='original'?'original.wav':'processed.wav')+'?'+Date.now();cur=which;
+ $('abl').textContent=which==='original'?'original':'your own voice';
+ if(keep){p.addEventListener('loadedmetadata',()=>{p.currentTime=t;if(playing)p.play();},{once:true});}}
+$('ab').onclick=()=>setSrc(cur==='original'?'processed':'original',true);
+async function render(){if(!preset)return;say('Working…');
+ const q=$('adv').open?{mode:'advanced',st:$('bc').value/100,wa:$('wa').value,br:$('br').value,pitch:$('pi').value,
+  vtl:$('vt').value,method:$('me').value}:{mode:'simple',amount:$('k').value/100};
+ const r=await fetch('render?'+new URLSearchParams(q));if(!r.ok){say(await r.text());return;}
+ $('save').disabled=false;$('ab').disabled=false;say('Ready.');setSrc('processed',true);}
+const soon=()=>{show();clearTimeout(timer);timer=setTimeout(render,400);};
+['k','bc','wa','br','pi','vt','me'].forEach(i=>$(i).addEventListener('input',soon));
+$('adv').addEventListener('toggle',async()=>{if($('adv').open&&preset){
+ const r=await (await fetch('preset?amount='+$('k').value/100)).json();
+ $('bc').value=Math.round(r.strength*100);$('wa').value=Math.round(r.warmth_db);$('br').value=r.brightness_db;
+ $('pi').value=r.pitch_st.toFixed(1);$('vt').value=r.vtl.toFixed(2);show();}soon();});
+async function upload(buf,name){say('Loading '+name+'…');
+ const r=await fetch('upload',{method:'POST',body:buf});
+ if(!r.ok){say('Could not read this audio. Use WAV, FLAC or OGG, or record here.');return;}
+ preset=await r.json();
+ $('voice').innerHTML='<small>Detected: <b>'+preset.voice+' voice</b> (median pitch '+Math.round(preset.f0)+' Hz): using the research preset for '+preset.voice+' voices.</small>';
+ setSrc('original',false);show();render();}
+$('f').onchange=async()=>{const file=$('f').files[0];if(file)upload(await file.arrayBuffer(),file.name);};
+const drop=$('drop');['dragover','dragenter'].forEach(e=>drop.addEventListener(e,ev=>{ev.preventDefault();drop.classList.add('over');}));
+['dragleave','drop'].forEach(e=>drop.addEventListener(e,()=>drop.classList.remove('over')));
+drop.addEventListener('drop',async ev=>{ev.preventDefault();const file=ev.dataTransfer.files[0];if(file)upload(await file.arrayBuffer(),file.name);});
+function wav(buf){const ch=buf.getChannelData(0),sr=buf.sampleRate,n=ch.length,b=new ArrayBuffer(44+n*2),v=new DataView(b);
+ const s=(o,x)=>{for(let i=0;i<x.length;i++)v.setUint8(o+i,x.charCodeAt(i));};
+ s(0,'RIFF');v.setUint32(4,36+n*2,true);s(8,'WAVE');s(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+ v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);s(36,'data');v.setUint32(40,n*2,true);
+ for(let i=0;i<n;i++){const x=Math.max(-1,Math.min(1,ch[i]));v.setInt16(44+i*2,x<0?x*0x8000:x*0x7fff,true);}return b;}
+$('rec').onclick=async()=>{
+ if(rec&&rec.state==='recording'){rec.stop();return;}
+ let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});}
+ catch(e){say('No microphone access: allow it in the browser, or drop a file instead.');return;}
+ chunks=[];rec=new MediaRecorder(stream);rec.ondataavailable=e=>chunks.push(e.data);
+ rec.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());clearInterval(tick);$('rec').textContent='● Record';$('rtime').textContent='';
+  const blob=new Blob(chunks);const ac=new AudioContext();const buf=await ac.decodeAudioData(await blob.arrayBuffer());
+  upload(wav(buf),'your recording');};
+ rec.start();t0=Date.now();$('rec').textContent='■ Stop';
+ tick=setInterval(()=>{$('rtime').textContent=Math.round((Date.now()-t0)/1000)+' s';},500);};
+$('save').onclick=()=>{const a=document.createElement('a');a.href='processed.wav?'+Date.now();a.download='ownvoice.wav';a.click();};
+$('quit').onclick=async()=>{await fetch('quit',{method:'POST'}).catch(()=>{});document.body.innerHTML='<h1>OwnVoice</h1><p>Stopped. You can close this tab.</p>';};
+show();
+</script></html>

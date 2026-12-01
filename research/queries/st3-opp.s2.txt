@@ -1,0 +1,1 @@
+("middle ear muscle" | stapedius | "acoustic reflex") + (vocalization | speech | phonation) + ("no effect" | "no attenuation" | "not significant" | absent)

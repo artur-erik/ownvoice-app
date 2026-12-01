@@ -1,0 +1,157 @@
+{
+ "source": "Won 2014 thesis, Fig. 4.10, thesis p. 70 (PDF p. 86): frequency response of the second filter f2 with the separation point crossing 0 dB (single curve '2nd filter')",
+ "image": "figures/img/won2014_fig4.10.png (PDF page 86 at 300 dpi, crop 0.10,0.08,0.92,0.40)",
+ "x_axis": {
+  "p1": [
+   709,
+   100
+  ],
+  "p2": [
+   1784.5,
+   10000
+  ],
+  "log": true
+ },
+ "y_axis": {
+  "p1": [
+   364.5,
+   15
+  ],
+  "p2": [
+   887.5,
+   -15
+  ],
+  "log": false
+ },
+ "calibration_check": "x: 10^3 tick at px 1246.5 maps to 999 Hz (0.1 %); y: 0 dB tick at px 625.5 maps to +0.03 dB. Consistency: 0 dB crossing interpolated from the picks at about 857 Hz vs 864 Hz in the caption/text (0.8 %)",
+ "curves": {
+  "f2": [
+   [
+    338,
+    503.5
+   ],
+   [
+    385,
+    501.5
+   ],
+   [
+    439,
+    499.0
+   ],
+   [
+    495,
+    495.5
+   ],
+   [
+    547,
+    492.5
+   ],
+   [
+    601,
+    489.5
+   ],
+   [
+    657,
+    488.0
+   ],
+   [
+    709,
+    486.5
+   ],
+   [
+    761,
+    483.5
+   ],
+   [
+    819,
+    485.0
+   ],
+   [
+    871,
+    500.5
+   ],
+   [
+    923,
+    511.5
+   ],
+   [
+    977,
+    522.5
+   ],
+   [
+    1033,
+    541.5
+   ],
+   [
+    1085,
+    559.5
+   ],
+   [
+    1139,
+    581.0
+   ],
+   [
+    1195,
+    613.5
+   ],
+   [
+    1247,
+    652.5
+   ],
+   [
+    1299,
+    692.0
+   ],
+   [
+    1357,
+    727.0
+   ],
+   [
+    1409,
+    775.5
+   ],
+   [
+    1461,
+    824.0
+   ],
+   [
+    1515,
+    846.0
+   ],
+   [
+    1571,
+    885.5
+   ],
+   [
+    1623,
+    926.0
+   ],
+   [
+    1677,
+    925.5
+   ],
+   [
+    1732,
+    923.5
+   ],
+   [
+    1784,
+    939.0
+   ],
+   [
+    1837,
+    955.5
+   ],
+   [
+    1894,
+    927.0
+   ],
+   [
+    1946,
+    821.5
+   ]
+  ]
+ },
+ "picked_by": "Claude, by eye, 2026-11-26 (curve centre by column scan of dark pixels; owner to check or replace with WebPlotDigitizer CSV)",
+ "resolution_px": 3
+}

@@ -1,0 +1,1 @@
+TITLE-ABS-KEY ( ( "own voice" OR "self-voice" OR "one's own voice" ) AND ( "recorded voice" OR recording ) AND ( prefer* OR "more natural" OR "as natural" OR attractiv* OR "sounds better" ) )

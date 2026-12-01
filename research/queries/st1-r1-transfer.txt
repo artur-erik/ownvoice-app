@@ -1,0 +1,1 @@
+TITLE-ABS-KEY ( ( "own voice" OR "one's own voice" OR "self-voice" OR "own speech" OR "self-generated speech" OR "autophon*" ) AND ( "bone conduct*" OR "air conduct*" OR "body conduct*" OR "occlusion effect" OR "ear canal" ) AND ( "transfer function*" OR transmission OR "sound pressure" OR vibration* OR measur* ) ) AND PUBYEAR > 1999 AND DOCTYPE ( ar OR cp OR re )
